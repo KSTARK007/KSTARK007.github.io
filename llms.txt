@@ -8,10 +8,9 @@ team (NVMe, iSCSI and vSCSI inside the ESXi kernel), and an intern at SAFARI @
 Carnegie Mellon. Joining Microsoft Research (Systems Research Group, Redmond)
 as a research intern in summer 2026.
 
-Current work: abstractions that simplify programming in disaggregated (CXL)
-environments; index structures for databases on emerging hardware; OS page
-caching on emerging hardware; and clustering-based caching that finds hidden
-memory access patterns.
+Awards: Best Paper Nominee at OSDI'26 (MEGALON); Presenter's Award, UIUC
+(2026); Distinguished Shadow PC Reviewer, EuroSys'26; travel grants to
+SOSP'26, EuroSys'26 and SOSP'24.
 
 Also writes agentic workload analysis: measuring what AI coding agents actually
 do to a serving system, and what that implies for scheduling, KV-cache
@@ -36,7 +35,7 @@ path geometry, so the markdown is both smaller and more complete.
 
 ## Publications
 
-- **Disk-Based LSMs: An Unexpectedly Good Index for Partly Coherent CXL Memory** — Kiran Hombal, Jiyu Hu, Marcos K. Aguilera, Ramnatthan Alagappan, Aishwarya Ganesan. SOSP'26 (to appear).
+- **Disk-Based LSMs: An Unexpectedly Good Index for Partly Coherent CXL Memory** — Kiran Hombal, Jiyu Hu, Marcos K. Aguilera, Ramnatthan Alagappan, Aishwarya Ganesan. SOSP'26.
 - **MEGALON: Efficient Data Sharing for Partly Coherent CXL Memory** — Jiyu Hu, Seokjoo Cho, Landon Johnson, Kiran Hombal, Shreesha G. Bhat, Marcos K. Aguilera, Ramnatthan Alagappan, Aishwarya Ganesan. OSDI'26. Best Paper Nominee.
 - **A Logically Disaggregated Cache for Replicated Storage Systems** — Kiran Hombal, Henry Zhu, Shreesha G. Bhat, Neil Kaushikkar, Ramnatthan Alagappan, Aishwarya Ganesan. EuroSys'26.
 - **Fault-Tolerant and Distributed Page Cache** — Kiran Hombal, Ramnatthan Alagappan, Aishwarya Ganesan. SySDW'24, SOSP Doctoral Workshop.
