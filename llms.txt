@@ -5,8 +5,8 @@
 Fourth-year PhD student advised by Aishwarya Ganesan and Ramnatthan Alagappan.
 Previously 3.5 years at VMware R&D as a kernel developer on the Core Storage
 team (NVMe, iSCSI and vSCSI inside the ESXi kernel), and an intern at SAFARI @
-Carnegie Mellon. Joining Microsoft Research (Systems Research Group, Redmond)
-as a research intern in summer 2026.
+Carnegie Mellon. Interned at Microsoft Research (Systems Research Group,
+Redmond) in summer 2026.
 
 Awards: Best Paper Nominee at OSDI'26 (MEGALON); Presenter's Award, UIUC
 (2026); Distinguished Shadow PC Reviewer, EuroSys'26; travel grants to
